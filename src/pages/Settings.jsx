@@ -1,4 +1,4 @@
-import { Moon, Sun, Languages, Info } from 'lucide-react'
+import { Moon, Sun, Languages, Info, LayoutDashboard } from 'lucide-react'
 import { useTheme } from '../context/ThemeContext'
 import { useLanguage } from '../context/LanguageContext'
 
@@ -12,7 +12,6 @@ function Settings() {
         Demo Data / மாதிரி தரவு
       </div>
 
-      {/* Dark/Light mode toggle */}
       <div className="bg-[#141C2F] rounded-2xl p-4 mb-4">
         <p className="text-white font-bold mb-3">Appearance / தோற்றம்</p>
         <button
@@ -39,7 +38,6 @@ function Settings() {
         </button>
       </div>
 
-      {/* Language preference */}
       <div className="bg-[#141C2F] rounded-2xl p-4 mb-4">
         <p className="text-white font-bold mb-3 flex items-center gap-2">
           <Languages size={18} color="#FACC15" />
@@ -66,7 +64,6 @@ function Settings() {
         </div>
       </div>
 
-      {/* About */}
       <div className="bg-[#141C2F] rounded-2xl p-4">
         <p className="text-white font-bold mb-2 flex items-center gap-2">
           <Info size={18} color="#FACC15" />
@@ -79,6 +76,16 @@ function Settings() {
           Built for Smart India Hackathon — SIH26072
         </p>
       </div>
+
+      <a
+        href="/dashboard"
+        className="flex items-center gap-2 bg-[#141C2F] rounded-2xl p-4 mt-4"
+      >
+        <LayoutDashboard size={18} color="#FACC15" />
+        <span className="text-white text-sm">
+          Authority Dashboard / அதிகாரி பலகை
+        </span>
+      </a>
     </div>
   )
 }

@@ -9,6 +9,7 @@ import Alerts from './pages/Alerts'
 import Forecast from './pages/Forecast'
 import Safety from './pages/Safety'
 import Settings from './pages/Settings'
+import Dashboard from './pages/Dashboard'
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
                 <Route path="/forecast" element={<Forecast />} />
                 <Route path="/safety" element={<Safety />} />
                 <Route path="/settings" element={<Settings />} />
+                <Route path="/dashboard" element={<Dashboard />} />
               </Routes>
             </div>
             <BottomNav />
